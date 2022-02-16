@@ -2,4 +2,4 @@
 Stopify, a clone of Spotify, is a music streaming platform where users are able to listen to select songs, create music playlists, and share music with their friends.
 
 ## Stopify Design Documents
-* [MVP List]()
+* [MVP List](https://github.com/avakil3/Stopify/wiki/MVP-List)
