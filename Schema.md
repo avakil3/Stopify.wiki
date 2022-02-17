@@ -51,12 +51,16 @@
 | `name`          | string        | not null, unique      |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
+* has_many: albums
 
 # Albums
 | **column name** | **data type** |      **details**      |
 |:---------------:|:-------------:|:---------------------:|
 | `id`            | integer       | primary key, not null |
 | `album_name`    | string        | not null              |
+| `artist_id`     | integer       | not null, indexed     |
 | `release_date`  | integer       | not null              |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
+* index on artist_id foreign key
+* has_many: songs
