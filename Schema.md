@@ -31,7 +31,25 @@
 * index on user_id foreign key
 
 # Liked Items
+| **column name** | **data type** |      **details**      |
+|:---------------:|:-------------:|:---------------------:|
+| `id`            | integer       | primary key, not null |
+| `liked_item_id` | integer       | not null, indexed     |
+| `item_type`     | string        | not null              |
+| `user_id`       | integer       | not null, indexed     |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+* index on liked_item_id, unique: true
+* index on user_id, unique: true
+
 # Artists
+| **column name** | **data type** |      **details**      |
+|:---------------:|:-------------:|:---------------------:|
+| `id`            | integer       | primary key, not null |
+| `name`          | string        | not null, unique      |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+
 # Albums
 | **column name** | **data type** |      **details**      |
 |:---------------:|:-------------:|:---------------------:|
