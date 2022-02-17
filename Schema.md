@@ -11,14 +11,15 @@
 * index on username and email
 
 # Songs
-| **column name** | **data type** | **details**                   |
-|-----------------|---------------|-------------------------------|
-| `id`            | integer       | primary key, indexed not null |
-| `album_id`      | integer       | not null                      |
-| `song_name`     | string        | not null, unique              |
-| `created_at`    | datetime      | not null                      |
-| `updated_at`    | datetime      | not null                      |
-* index on song id
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | primary key, indexed, not null |
+| `album_id`      | integer       | not null, indexed              |
+| `song_name`     | string        | not null, unique               |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+* index on song id and album_id
+* belongs_to: album
 
 # Playlists
 | **column name** | **data type** |      **details**      |
@@ -29,6 +30,7 @@
 | `created_at`    | datetime      | not null              |
 | updated_at      | datetime      | not null              |
 * index on user_id foreign key
+
 
 # Liked Items
 | **column name** | **data type** |      **details**      |
