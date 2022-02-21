@@ -9,8 +9,8 @@
       },
       2: {
         id: 2,
-        username: "Vakil",
-        email: 'vakil@gmail.com'
+        username: "Eddie",
+        email: 'eddie@gmail.com'
       }
     },
     likes: {
