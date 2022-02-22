@@ -1,5 +1,5 @@
 * `/` 
-   * Home - when logged in, discover songs, albums, new artists, and see playlists
+   * Homepage when logged in: discover songs, albums, new artists, and see playlists
    * when not logged in, see a sign up modal 
 * `/login`
    * `SessionForm`
@@ -21,7 +21,10 @@
    * `AlbumIndex`
    * `AlbumIndexItem`
    * `AlbumShowHeader`
-   * `AlbumShowPlaylist`
+* `/playlists/:playlistID` - show playlists
+   * `PlaylistIndex`
+   * `PlaylistIndexItem`
+   * `PlaylistShowHeader`
 * `/songs/:songId` - show song
    * `SongIndex`
    * `SongIndexItem`
