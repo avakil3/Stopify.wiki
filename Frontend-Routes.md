@@ -1,3 +1,4 @@
+# Frontend Routes
 * `/` 
    * Homepage when logged in: discover songs, albums, new artists, and see playlists
    * when not logged in, see a sign up modal 
@@ -34,3 +35,7 @@
    * `LikedSongs`
    * `LikedSongsPlaylist`
    * `LikedSongsHeader`
+
+# Modals
+* Sign up
+* Settings
