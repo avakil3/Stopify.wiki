@@ -21,8 +21,8 @@
     7. like song button
 
 ## 4. Playlists (2 days)
-* Users can create custom playlists
-* Users can view / edit songs that were added to the playlist
+* CRUD feature where users can create, read, update and delete custom playlists
+* Users can view, edit, or delete songs that were added to the playlist. They can create / delete new playlists as they like.
 * The playlist page will have buttons to start default playback or shuffle the playlist songs
 
 ## 5. Likes (2 days)
