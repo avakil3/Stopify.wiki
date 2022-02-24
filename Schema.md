@@ -9,7 +9,7 @@
 | `created_at`      | datetime      | not null                           |
 | `updated_at`      | datetime      | not null                           |
 * index on username and email
-* `has_many`: playlists
+* `has_many`: playlists (referencing user_id and playlist_id foreign key)
 
 # Songs
 | **column name** | **data type** | **details**                    |
@@ -56,7 +56,7 @@
 | `name`          | string        | not null, unique      |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
-* `has_many`: albums
+* `has_many`: albums (referencing artist_id foreign key Albums table)
 
 # Albums
 | **column name** | **data type** |      **details**      |
@@ -68,5 +68,5 @@
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 * index on artist_id foreign key
-* `has_many`: songs
+* `has_many`: songs (referencing id from the Songs table)
 * artist_id represents a foreign key to the Artist table
