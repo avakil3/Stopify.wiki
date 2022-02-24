@@ -33,7 +33,17 @@
 | updated_at      | datetime      | not null              |
 * index on user_id foreign key
 * `has_one`: owner (referencing user_id foreign key)
-* JOINS table of "Playlist_Songs" will house [playlist_id, song_id] foreign key entries to track which songs are in which playlist
+
+# Playlist_Songs
+| **column name** | **data type** |      **details**      |
+|:---------------:|:-------------:|:---------------------:|
+| `id`            | integer       | primary key, not null |
+| `playlist_id`   | integer       | not null, indexed     |
+| `song_id`       | integer       | not null, indexed     |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+* Will house foreign key entries to track which songs are in which playlist
+* Playlist_id will reference the playlists table and song_id will reference the songs table 
 
 # Liked Items
 | **column name** | **data type** |      **details**      |
