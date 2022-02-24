@@ -9,6 +9,7 @@
 | `created_at`      | datetime      | not null                           |
 | `updated_at`      | datetime      | not null                           |
 * index on username and email
+* `has_many`: playlists
 
 # Songs
 | **column name** | **data type** | **details**                    |
@@ -19,7 +20,8 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 * index on song id and album_id
-* belongs_to: album
+* `belongs_to`: album (referencing album_id foreign key)
+* `has_many`: playlist_likes
 
 # Playlists
 | **column name** | **data type** |      **details**      |
@@ -30,7 +32,8 @@
 | `created_at`    | datetime      | not null              |
 | updated_at      | datetime      | not null              |
 * index on user_id foreign key
-
+* `has_one`: owner (referencing user_id foreign key)
+* JOINS table of "Playlist_Songs" will house [playlist_id, song_id] foreign key entries to track which songs are in which playlist
 
 # Liked Items
 | **column name** | **data type** |      **details**      |
@@ -43,6 +46,8 @@
 | `updated_at`    | datetime      | not null              |
 * index on liked_item_id, unique: true
 * index on user_id, unique: true
+* liked_item_id represents a foreign key for the song, artist, or album that was liked
+* user_id is a foreign key referencing the owner of the like from the Users table
 
 # Artists
 | **column name** | **data type** |      **details**      |
@@ -51,7 +56,7 @@
 | `name`          | string        | not null, unique      |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
-* has_many: albums
+* `has_many`: albums
 
 # Albums
 | **column name** | **data type** |      **details**      |
@@ -63,4 +68,5 @@
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 * index on artist_id foreign key
-* has_many: songs
+* `has_many`: songs
+* artist_id represents a foreign key to the Artist table
